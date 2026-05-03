@@ -1,5 +1,5 @@
 import NavBarsau from "./../components/NavBarsau"
-import Footersau from "./../components/Footersau"
+import FooterSAU from "./../components/FooterSAU"
 import bmi from './../assets/bmi.png'
 import { Link } from "react-router-dom"
 
@@ -45,11 +45,9 @@ export default function Bmi() {
             กลับไปหน้าหลัก
           </Link>
         </div>
-        {/* --------------------------------------- */}
-        
         
         {/* ส่วนของ Footer */}
-        <Footersau />
+        <FooterSAU />
         
     </>
   )
